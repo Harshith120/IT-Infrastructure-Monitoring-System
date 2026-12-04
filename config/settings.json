@@ -1,0 +1,31 @@
+{
+  "Thresholds": {
+    "CPUWarning": 75,
+    "CPUCritical": 90,
+    "MemoryWarning": 80,
+    "MemoryCritical": 90,
+    // "DiskWarning": 10,  
+  "DiskWarning": 80,
+    "DiskCritical": 90
+  },
+  "Network": {
+    "Targets": [
+      "8.8.8.8",
+      "1.1.1.1"
+    ]
+  },
+  // "Targets": [
+  //   "192.0.2.1"
+  // ],
+
+  "Services": [
+    "Winmgmt",
+    "EventLog",
+    "Schedule",
+    "Dnscache"
+  ],
+  "Monitoring": {
+    "IntervalMinutes": 5,
+    "ReportRetentionDays": 30
+  }
+ }

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Infrastructure Health Report</title>
+<style>
+body {
+    font-family: Arial, sans-serif;
+    margin: 30px;
+    background: #f4f6f9;
+    color: #222;
+}
+h1, h2 {
+    color: #17365d;
+}
+.card {
+    background: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+}
+table {
+    border-collapse: collapse;
+    width: 100%;
+    background: white;
+}
+th, td {
+    padding: 10px;
+    border: 1px solid #ddd;
+    text-align: left;
+}
+th {
+    background: #17365d;
+    color: white;
+}
+</style>
+</head>
+<body>
+
+<h1>IT Infrastructure Monitoring Report</h1>
+
+<div class="card">
+    <h2>System Overview</h2>
+    <p>Computer: HARSHITH07</p>
+    <p>Generated: 2026-12-04 15:10:35</p>
+    <p>Overall Health: Healthy</p>
+</div>
+
+<div class="card">
+    <h2>Performance Summary</h2>
+    <table> <colgroup><col/><col/></colgroup> <tr><th>Metric</th><th>Value</th></tr> <tr><td>CPU</td><td>16%</td></tr> <tr><td>Memory</td><td>56.52%</td></tr> <tr><td>Uptime</td><td>309.03 Hours</td></tr> </table>
+</div>
+
+<div class="card">
+    <h2>Disk Monitoring</h2>
+    <table> <colgroup><col/><col/><col/><col/><col/></colgroup> <tr><th>Drive</th><th>TotalGB</th><th>UsedGB</th><th>FreeGB</th><th>UsagePercent</th></tr> <tr><td>C:</td><td>952.6</td><td>138.64</td><td>813.96</td><td>14.55</td></tr> </table>
+</div>
+
+<div class="card">
+    <h2>Windows Services</h2>
+    <table> <colgroup><col/><col/><col/></colgroup> <tr><th>ServiceName</th><th>Status</th><th>StartType</th></tr> <tr><td>Winmgmt</td><td>Running</td><td>Automatic</td></tr> <tr><td>EventLog</td><td>Running</td><td>Automatic</td></tr> <tr><td>Schedule</td><td>Running</td><td>Automatic</td></tr> <tr><td>Dnscache</td><td>Running</td><td>Automatic</td></tr> </table>
+</div>
+
+<div class="card">
+    <h2>Network Connectivity</h2>
+    <table> <colgroup><col/><col/><col/><col/></colgroup> <tr><th>Target</th><th>Port</th><th>Reachable</th><th>Status</th></tr> <tr><td>8.8.8.8</td><td>443</td><td>True</td><td>Connected</td></tr> <tr><td>1.1.1.1</td><td>443</td><td>True</td><td>Connected</td></tr> </table>
+</div>
+
+<div class="card">
+    <h2>Infrastructure Alerts</h2>
+    <ul><li>No infrastructure issues detected.</li></ul>
+</div>
+
+</body>
+</html>
