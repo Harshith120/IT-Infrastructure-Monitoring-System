@@ -58,7 +58,7 @@ See [`docs/Test-Plan.md`](docs/Test-Plan.md) for additional test scenarios and g
 
 ```text
 config/     Monitoring configuration
- data/      Appended monitoring history (JSON Lines)
+data/       Appended monitoring history (JSON Lines)
 docs/       Test plan and documentation
 logs/       Monitoring alert log
 reports/    Generated HTML reports
@@ -66,4 +66,3 @@ scripts/    Scheduled-task registration script
 src/        Main entry point and monitoring modules
 tests/      Pester tests
 ```
-
